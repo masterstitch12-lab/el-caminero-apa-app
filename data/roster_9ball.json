@@ -1,0 +1,97 @@
+{
+  "team": "El Caminero (02)",
+  "division": "McAllen Thursday APA 9-Ball (241)",
+  "gameType": "9-ball",
+  "season": "Spring 2026",
+  "teamCap": 23,
+  "players": [
+    {
+      "id": "78502159",
+      "name": "Gerardo Higareda",
+      "skillLevel": 3,
+      "matchesWon": 8,
+      "matchesPlayed": 12,
+      "winPercentage": 66.67,
+      "ppm": 12.17,
+      "pa": 60.83,
+      "notes": ""
+    },
+    {
+      "id": null,
+      "name": "Ramiro Montemayor",
+      "skillLevel": 3,
+      "matchesWon": 0,
+      "matchesPlayed": 0,
+      "winPercentage": 0,
+      "ppm": 0,
+      "pa": 0,
+      "notes": "APA ID pending"
+    },
+    {
+      "id": "78504637",
+      "name": "Valerie Ledezma",
+      "skillLevel": 1,
+      "matchesWon": 0,
+      "matchesPlayed": 1,
+      "winPercentage": 0,
+      "ppm": 0,
+      "pa": 0,
+      "notes": ""
+    },
+    {
+      "id": null,
+      "name": "Francisco Ruiz",
+      "skillLevel": 6,
+      "matchesWon": 0,
+      "matchesPlayed": 0,
+      "winPercentage": 0,
+      "ppm": 0,
+      "pa": 51.11,
+      "notes": "APA ID pending"
+    },
+    {
+      "id": "78504471",
+      "name": "Olegario Zarazua",
+      "skillLevel": 5,
+      "matchesWon": 10,
+      "matchesPlayed": 15,
+      "winPercentage": 66.67,
+      "ppm": 11.53,
+      "pa": 57.67,
+      "notes": ""
+    },
+    {
+      "id": "78504027",
+      "name": "Jose Castillo",
+      "skillLevel": 6,
+      "matchesWon": 6,
+      "matchesPlayed": 9,
+      "winPercentage": 66.67,
+      "ppm": 11.89,
+      "pa": 59.44,
+      "notes": ""
+    },
+    {
+      "id": "78502349",
+      "name": "Miguel Lopez",
+      "skillLevel": 7,
+      "matchesWon": 7,
+      "matchesPlayed": 9,
+      "winPercentage": 77.78,
+      "ppm": 12.67,
+      "pa": 63.33,
+      "notes": "Team captain"
+    },
+    {
+      "id": "78504600",
+      "name": "Jose Cantu",
+      "skillLevel": 2,
+      "matchesWon": 1,
+      "matchesPlayed": 6,
+      "winPercentage": 16.67,
+      "ppm": 5.83,
+      "pa": 29.17,
+      "notes": ""
+    }
+  ]
+}
