@@ -1,0 +1,97 @@
+{
+  "team": "El Caminero (02)",
+  "division": "McAllen Thursday APA 8-Ball (041)",
+  "gameType": "8-ball",
+  "season": "Summer 2026",
+  "teamCap": 23,
+  "players": [
+    {
+      "id": "78502126",
+      "name": "Javier Cubaque",
+      "skillLevel": 4,
+      "matchesWon": 1,
+      "matchesPlayed": 1,
+      "winPercentage": 100,
+      "ppm": 2.0,
+      "pa": 66.67,
+      "notes": ""
+    },
+    {
+      "id": "78502159",
+      "name": "Gerardo Higareda",
+      "skillLevel": 4,
+      "matchesWon": 1,
+      "matchesPlayed": 1,
+      "winPercentage": 100,
+      "ppm": 3.0,
+      "pa": 100,
+      "notes": ""
+    },
+    {
+      "id": "78504002",
+      "name": "Francisco Aldape",
+      "skillLevel": 6,
+      "matchesWon": 0,
+      "matchesPlayed": 0,
+      "winPercentage": 0,
+      "ppm": 0,
+      "pa": 0,
+      "notes": ""
+    },
+    {
+      "id": "78504471",
+      "name": "Olegario Zarazua",
+      "skillLevel": 5,
+      "matchesWon": 0,
+      "matchesPlayed": 1,
+      "winPercentage": 0,
+      "ppm": 1.0,
+      "pa": 33.33,
+      "notes": ""
+    },
+    {
+      "id": "78502349",
+      "name": "Miguel Lopez",
+      "skillLevel": 7,
+      "matchesWon": 0,
+      "matchesPlayed": 1,
+      "winPercentage": 0,
+      "ppm": 0,
+      "pa": 0,
+      "notes": "Team captain"
+    },
+    {
+      "id": "78504600",
+      "name": "Jose Cantu",
+      "skillLevel": 3,
+      "matchesWon": 1,
+      "matchesPlayed": 1,
+      "winPercentage": 100,
+      "ppm": 3.0,
+      "pa": 100,
+      "notes": ""
+    },
+    {
+      "id": "78503554",
+      "name": "Eduardo Andaverde",
+      "skillLevel": 4,
+      "matchesWon": 0,
+      "matchesPlayed": 0,
+      "winPercentage": 0,
+      "ppm": 0,
+      "pa": 0,
+      "notes": ""
+    },
+    {
+      "id": "78504652",
+      "name": "Fabian Rivas",
+      "skillLevel": null,
+      "matchesWon": 0,
+      "matchesPlayed": 0,
+      "winPercentage": 0,
+      "ppm": 0,
+      "pa": 0,
+      "notes": "Skill level pending"
+    }
+  ]
+}
