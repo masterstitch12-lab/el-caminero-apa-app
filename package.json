@@ -1,0 +1,9 @@
+{
+  "name": "el-caminero-02",
+  "version": "1.0.0",
+  "description": "Full-stack web app for APA pool team El Caminero (02), McAllen/RGV TX",
+  "main": "server/index.js",
+  "scripts": { "start": "node --no-warnings server/index.js" },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}
